@@ -1,0 +1,8 @@
+.Rhistory
+.RData
+*.rds
+*.RData
+*.csv
+*.xlsx
+analysis/
+.DS_Store
