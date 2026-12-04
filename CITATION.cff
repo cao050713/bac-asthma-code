@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+title: >-
+  Analysis code for the MHC-II-anchored seven-gene signature
+  childhood asthma study
+message: >-
+  If you use this code, please cite both the software (this repository)
+  and the associated manuscript.
+type: software
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24836400
+    description: >-
+      Zenodo archive, all versions (concept DOI); the current version is
+      10.5281/zenodo.24836401 for v1.0.0 and later releases carry their own
+      version DOIs.
+authors:
+  - family-names: Cao
+    given-names: Xuanang
+version: 1.0.0
+date-released: "2026-12-04"
+license: MIT
+repository-code: >-
+  https://github.com/cao050713/bac-asthma-code
+keywords:
+  - asthma
+  - scRNA-seq
+  - WGCNA
+  - machine learning
+  - CellChat

@@ -1,5 +1,7 @@
 # Code for: An MHC-II-anchored seven-gene signature defines putative molecular subgroups of childhood asthma
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24836400.svg)](https://doi.org/10.5281/zenodo.24836400)
+
 This repository contains the analysis code for the above manuscript.
 
 ## Workflow
@@ -30,4 +32,6 @@ GSVA 2.0.7, clusterProfiler 4.14.6, edgeR (see Table S3 for full list).
 
 ## Citation
 
-[Manuscript DOI to be added upon publication]
+Code archive: Xuanang Cao (2026). *Analysis code for the childhood asthma BAC study* (v1.0.0). Zenodo. <https://doi.org/10.5281/zenodo.24836400>
+
+Manuscript: [Manuscript DOI to be added upon publication]
